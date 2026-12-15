@@ -9,7 +9,7 @@ title: Decision plan: Signup
 | Status | Draft for business review |
 | Date | 2026-12-02 |
 | Feature | Member signup (pay-first ESSENTIAL) |
-| Based on | [[Logical Design] Signup](logical), [[Technical Design] Signup](technical) |
+| Based on | [[Logical Design] Signup](design-signup-logical), [[Technical Design] Signup](design-signup-technical) |
 
 ## 1. Current flow (as-is)
 
@@ -136,4 +136,4 @@ Same pay-first shell unless D1-C / D5-B force reorder. With ★ defaults: verify
 
 ---
 
-[Pack hub](design/signup) · [Logical](logical) · [Technical](technical) · [Decision](decision) · [Home](Home)
+[Pack hub](design-signup) · [Logical](design-signup-logical) · [Technical](design-signup-technical) · [Decision](design-signup-decision) · [Home](Home)

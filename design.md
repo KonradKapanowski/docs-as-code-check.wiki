@@ -1,4 +1,3 @@
-
 ---
 title: Design
 ---
@@ -11,7 +10,7 @@ Function & Longevity design packs mirrored from `fl-web-app/docs/design` for bro
 
 | Pack | Logical | Technical | Decision |
 |------|---------|-----------|----------|
-| [Login / Forgot / Reset](login) | [Logical](login/logical) | [Technical](login/technical) | [Decision](login/decision) |
-| [Signup / Register](signup) | [Logical](signup/logical) | [Technical](signup/technical) | [Decision](signup/decision) |
+| [Login / Forgot / Reset](design-login) | [Logical](design-login-logical) | [Technical](design-login-technical) | [Decision](design-login-decision) |
+| [Signup / Register](design-signup) | [Logical](design-signup-logical) | [Technical](design-signup-technical) | [Decision](design-signup-decision) |
 
 [← Home](Home)

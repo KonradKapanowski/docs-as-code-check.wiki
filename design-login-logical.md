@@ -11,8 +11,8 @@ title: [Logical design][Web app] Login
 | Scope | Log in, reset-password modal, set new password from email link |
 | Env observed | Production web app + local Vite |
 | Locale(s) | EN (screenshots); PL available in UI |
-| Related technical design | [[Technical Design] Login / Forgot / Reset](technical) |
-| Related decision plan | [[Decision Plan] Login / Forgot / Reset](decision) |
+| Related technical design | [[Technical Design] Login / Forgot / Reset](design-login-technical) |
+| Related decision plan | [[Decision Plan] Login / Forgot / Reset](design-login-decision) |
 
 ## 1. Entering the "Login" process
 
@@ -36,7 +36,7 @@ No account-type switch and no social/SSO on this screen.
 
 ### 2.1 Sign in with email and password
 
-![Login default](assets/01-login-default.png)
+![Login default](assets/login/01-login-default.png)
 
 Fields are checked on the client before any request. Placeholders carry **Email** / **Password** (EN) or **E-mail** / **Hasło** (PL). Show/hide password works; its accessible name stays English even in PL.
 
@@ -61,7 +61,7 @@ On failure:
 - inactive / suspended accounts get only that toast — no next step on this screen,
 - the member stays on log in and can retry.
 
-![Login validation](assets/02-login-validation-required.png)
+![Login validation](assets/login/02-login-validation-required.png)
 
 Unknown email and wrong password produce different toast text today. Footer **FAQs** under the form does not open FAQ content (header FAQ works).
 
@@ -69,7 +69,7 @@ Unknown email and wrong password produce different toast text today. Footer **FA
 
 **Reset password** opens a modal without leaving log in.
 
-![Reset password modal](assets/03-login-reset-password-modal.png)
+![Reset password modal](assets/login/03-login-reset-password-modal.png)
 
 Title **Reset Your Password**, short instructions, **Email Address**, **Continue**. Closing discards modal input.
 
@@ -87,11 +87,11 @@ From the mailbox, the member opens the reset link (set-new-password page with a 
 
 If the link has no token, the form is hidden. The page says the link is invalid or incomplete, with **Back to log in**.
 
-![Reset password missing token](assets/04-reset-password-missing-token.png)
+![Reset password missing token](assets/login/04-reset-password-missing-token.png)
 
 With a token, the member sees **Set a new password**, **New password**, **Confirm new password**, and **Save password**.
 
-![Reset password with token](assets/05-reset-password-with-token.png)
+![Reset password with token](assets/login/05-reset-password-with-token.png)
 
 Client rules:
 
@@ -131,7 +131,7 @@ On failure, expired / used / invalid token (and similar) collapse into one gener
 - Assumption: Forgot + set-new-password belong in this Login pack.
 - Assumption: Screenshots are EN; PL checked in UI.
 
-See [[Decision Plan] Login / Forgot / Reset](decision).
+See [[Decision Plan] Login / Forgot / Reset](design-login-decision).
 
 ## 5. Appendix — messages observed
 
@@ -151,4 +151,4 @@ See [[Decision Plan] Login / Forgot / Reset](decision).
 
 ---
 
-[Pack hub](design/login) · [Logical](logical) · [Technical](technical) · [Decision](decision) · [Home](Home)
+[Pack hub](design-login) · [Logical](design-login-logical) · [Technical](design-login-technical) · [Decision](design-login-decision) · [Home](Home)

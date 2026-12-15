@@ -10,8 +10,8 @@ title: [Logical design][Web app] Signup
 | Date | 2026-12-02 |
 | Scope | Member signup form, inline checkout (ESSENTIAL), register success / cancel |
 | Locale(s) | EN (copy below); PL available in UI |
-| Related technical design | [[Technical Design] Signup](technical) |
-| Related decision plan | [[Decision Plan] Signup](decision) |
+| Related technical design | [[Technical Design] Signup](design-signup-technical) |
+| Related decision plan | [[Decision Plan] Signup](design-signup-decision) |
 
 ## 1. Entering the "Signup" process
 
@@ -35,13 +35,13 @@ Title **Member Signup**, subtitle about owning health, features card (**Function
 
 ### 2.1 Credentials and Get Started
 
-![Signup credentials](assets/01-signup-credentials.png)
+![Signup credentials](assets/signup/01-signup-credentials.png)
 
 Guest enters **Email**, **Password**, **Confirm Password**, then **Get Started** (scrolls to personal details).
 
 On **Continue** with empty/invalid credentials, errors show **under each field** (red):
 
-![Signup validation — credentials](assets/06-signup-validation-credentials.png)
+![Signup validation — credentials](assets/signup/06-signup-validation-credentials.png)
 
 | Field | Rule | Copy (EN) under field |
 |-------|------|------------------------|
@@ -54,19 +54,19 @@ On **Continue** with empty/invalid credentials, errors show **under each field**
 
 Before payment, the app also checks whether the email is free. Taken → error above **Continue** with link to log in:
 
-![Signup — email already registered](assets/07-signup-email-already-registered.png)
+![Signup — email already registered](assets/signup/07-signup-email-already-registered.png)
 
 **This email is already registered. Log in instead.** Check failure → **Could not verify this email. Please try again.**
 
 ### 2.2 Identity, address, agreements
 
-![Signup full form](assets/02-signup-full-form.png)
+![Signup full form](assets/signup/02-signup-full-form.png)
 
 **Create your account** explains that a US or Polish mailing address and phone are required, and that a payment card must be on file.
 
 **Legal Name** — first + last must match lab ID. **Phone** (dial **+1** / **+48** + national number). **Date of Birth** (MM/DD/YYYY). **Biological Sex** (Female / Male). If Female: pregnancy question; **Yes** blocks registration (FE as-is):
 
-![Signup — pregnancy blocked](assets/08-signup-pregnancy-blocked.png)
+![Signup — pregnancy blocked](assets/signup/08-signup-pregnancy-blocked.png)
 
 **We currently do not accept registrations from pregnant women.**
 
@@ -76,7 +76,7 @@ Three required agreements (terms + privacy, authorization for medical informatio
 
 **Continue** runs full client validation. Empty submit shows errors under fields and next to agreements:
 
-![Signup validation — full form](assets/06-signup-validation-full.png)
+![Signup validation — full form](assets/signup/06-signup-validation-full.png)
 
 | Field / control | Rule | Copy (EN) |
 |-----------------|------|-----------|
@@ -99,7 +99,7 @@ While submitting, the primary action shows a busy label and stays disabled. On s
 
 ### 2.3 Payment (inline Stripe)
 
-![Signup payment](assets/03-signup-payment.png)
+![Signup payment](assets/signup/03-signup-payment.png)
 
 Checkout shows order summary for annual membership, HSA/FSA note, and Stripe Elements (**Pay now** / loading / unavailable if publishable key missing). Gift / redemption code is **out of scope for now** (cut from this path).
 
@@ -111,13 +111,13 @@ On cancel / abandoned payment they may land on cancel copy or remain able to ret
 
 ### 2.4 Register success / cancel
 
-![Register success](assets/04-register-success.png)
+![Register success](assets/signup/04-register-success.png)
 
 **Payment completed successfully** — short loading (**We're finalizing your account…**), then on success: **Registration is complete and your account is signed in.** + **Go to account**.
 
 If signup data is missing from the browser session after pay: bounce to signup (or missing-data error). If account create / sign-in fails (e.g. inactive): error copy + **Back to signup** / **Go to login**.
 
-![Register cancel](assets/05-register-cancel.png)
+![Register cancel](assets/signup/05-register-cancel.png)
 
 **Payment canceled** — guest can **Back to signup**.
 
@@ -175,7 +175,7 @@ If signup data is missing from the browser session after pay: bounce to signup (
 **Assumption:** Gift / redemption and access-code / SaaSquatch are cut for now — not part of this signup path.  
 **Assumption:** Screenshots are EN; PL available in UI.
 
-See [[Decision Plan] Signup](decision).
+See [[Decision Plan] Signup](design-signup-decision).
 
 ## 5. Appendix — messages observed (EN)
 
@@ -193,4 +193,4 @@ Field validation copy is listed in §2.1–2.2 (and screenshots `06-*`). Other o
 
 ---
 
-[Pack hub](design/signup) · [Logical](logical) · [Technical](technical) · [Decision](decision) · [Home](Home)
+[Pack hub](design-signup) · [Logical](design-signup-logical) · [Technical](design-signup-technical) · [Decision](design-signup-decision) · [Home](Home)

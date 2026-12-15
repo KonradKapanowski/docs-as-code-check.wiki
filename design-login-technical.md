@@ -9,8 +9,8 @@ title: [Technical Design] Login
 | Status | Draft for review |
 | Date | 2026-12-01 |
 | Scope | `fl-web-app` login + password reset; `fl-backend-app` public signin / forgot / reset |
-| Related logical design | [[Logical Design] Login / Forgot / Reset](logical) |
-| Related decision plan | [[Decision Plan] Login / Forgot / Reset](decision) |
+| Related logical design | [[Logical Design] Login / Forgot / Reset](design-login-logical) |
+| Related decision plan | [[Decision Plan] Login / Forgot / Reset](design-login-decision) |
 | Backend verified | yes — `SigninController`, validators/DTOs/errors; `ForgotPasswordController`; `ResetPasswordController`; `PasswordResetService` |
 
 ## Introduction
@@ -254,7 +254,7 @@ Client Zod on this page includes max 50, but the max-length message currently re
 | **Medium** | Move reset modal/page onto shared TextField/Button + `semantic-error`. |
 | **Low** | i18n for show/hide password aria names. |
 
-Recommended engineering defaults and delivery order: [[Decision Plan] Login / Forgot / Reset](decision).
+Recommended engineering defaults and delivery order: [[Decision Plan] Login / Forgot / Reset](design-login-decision).
 
 ## Open questions
 
@@ -280,4 +280,4 @@ Recommended engineering defaults and delivery order: [[Decision Plan] Login / Fo
 
 ---
 
-[Pack hub](design/login) · [Logical](logical) · [Technical](technical) · [Decision](decision) · [Home](Home)
+[Pack hub](design-login) · [Logical](design-login-logical) · [Technical](design-login-technical) · [Decision](design-login-decision) · [Home](Home)
