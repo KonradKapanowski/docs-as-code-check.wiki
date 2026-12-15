@@ -1,8 +1,8 @@
 ---
-title: [Logical design][Web app] Login
+title: [Logical Design] Login
 ---
 
-# [Logical design][Web app] Login
+# [Logical Design] Login
 
 | Field | Value |
 |-------|-------|
@@ -11,8 +11,8 @@ title: [Logical design][Web app] Login
 | Scope | Log in, reset-password modal, set new password from email link |
 | Env observed | Production web app + local Vite |
 | Locale(s) | EN (screenshots); PL available in UI |
-| Related technical design | [[Technical Design] Login / Forgot / Reset](design-login-technical) |
-| Related decision plan | [[Decision Plan] Login / Forgot / Reset](design-login-decision) |
+| Related technical design | [[Technical Design] Login / Forgot / Reset](technical-design-login) |
+| Related decision plan | [[Decision Plan] Login / Forgot / Reset](decision-plan-login) |
 
 ## 1. Entering the "Login" process
 
@@ -131,7 +131,7 @@ On failure, expired / used / invalid token (and similar) collapse into one gener
 - Assumption: Forgot + set-new-password belong in this Login pack.
 - Assumption: Screenshots are EN; PL checked in UI.
 
-See [[Decision Plan] Login / Forgot / Reset](design-login-decision).
+See [[Decision Plan] Login](decision-plan-login).
 
 ## 5. Appendix — messages observed
 
@@ -151,4 +151,4 @@ See [[Decision Plan] Login / Forgot / Reset](design-login-decision).
 
 ---
 
-[Pack hub](design-login) · [Logical](design-login-logical) · [Technical](design-login-technical) · [Decision](design-login-decision) · [Home](Home)
+[Technical Design](technical-design-login) · [Decision Plan](decision-plan-login) · [Home](Home)

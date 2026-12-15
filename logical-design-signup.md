@@ -1,8 +1,8 @@
 ---
-title: [Logical design][Web app] Signup
+title: [Logical Design] Signup
 ---
 
-# [Logical design][Web app] Signup
+# [Logical Design] Signup
 
 | Field | Value |
 |-------|-------|
@@ -10,8 +10,8 @@ title: [Logical design][Web app] Signup
 | Date | 2026-12-02 |
 | Scope | Member signup form, inline checkout (ESSENTIAL), register success / cancel |
 | Locale(s) | EN (copy below); PL available in UI |
-| Related technical design | [[Technical Design] Signup](design-signup-technical) |
-| Related decision plan | [[Decision Plan] Signup](design-signup-decision) |
+| Related technical design | [[Technical Design] Signup](technical-design-signup) |
+| Related decision plan | [[Decision Plan] Signup](decision-plan-signup) |
 
 ## 1. Entering the "Signup" process
 
@@ -175,7 +175,7 @@ If signup data is missing from the browser session after pay: bounce to signup (
 **Assumption:** Gift / redemption and access-code / SaaSquatch are cut for now — not part of this signup path.  
 **Assumption:** Screenshots are EN; PL available in UI.
 
-See [[Decision Plan] Signup](design-signup-decision).
+See [[Decision Plan] Signup](decision-plan-signup).
 
 ## 5. Appendix — messages observed (EN)
 
@@ -193,4 +193,4 @@ Field validation copy is listed in §2.1–2.2 (and screenshots `06-*`). Other o
 
 ---
 
-[Pack hub](design-signup) · [Logical](design-signup-logical) · [Technical](design-signup-technical) · [Decision](design-signup-decision) · [Home](Home)
+[Technical Design](technical-design-signup) · [Decision Plan](decision-plan-signup) · [Home](Home)

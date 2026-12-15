@@ -9,8 +9,8 @@ title: [Technical Design] Signup
 | Status | Draft for review |
 | Date | 2026-12-02 |
 | Scope | `fl-web-app` `/signup` + inline Stripe + `/register/success` / `/register/cancel`; `fl-backend-app` public signup, email-available, subscription offer/intent, activation |
-| Related logical design | [[Logical Design] Signup](design-signup-logical) |
-| Related decision plan | [[Decision Plan] Signup](design-signup-decision) |
+| Related logical design | [[Logical Design] Signup](logical-design-signup) |
+| Related decision plan | [[Decision Plan] Signup](decision-plan-signup) |
 | Backend verified | yes — `SignupController`, `CheckEmailAvailabilityController`, `SignupService` / validators / `SignupErrorCode`; `CreateCheckoutSessionController` offer + intent; `SubscriptionActivationService`; `VerificationTokenType` |
 
 ## Introduction
@@ -335,8 +335,8 @@ Cut for now on this path (Decision D4). Residual gift UI should be removed or cl
 
 This path sells **ESSENTIAL** only (`PaymentForm` + catalog default).
 
-Recommended defaults and delivery order: [[Decision Plan] Signup](design-signup-decision).
+Recommended defaults and delivery order: [[Decision Plan] Signup](decision-plan-signup).
 
 ---
 
-[Pack hub](design-signup) · [Logical](design-signup-logical) · [Technical](design-signup-technical) · [Decision](design-signup-decision) · [Home](Home)
+[Logical Design](logical-design-signup) · [Decision Plan](decision-plan-signup) · [Home](Home)

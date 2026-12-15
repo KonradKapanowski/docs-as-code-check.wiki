@@ -4,15 +4,14 @@ title: Wiki sidebar
 
 **[Home](Home)**
 
-### Design
-- [Overview](design)
-- **Login**
-  - [Pack hub](design-login)
-  - [Logical](design-login-logical)
-  - [Technical](design-login-technical)
-  - [Decision](design-login-decision)
-- **Signup**
-  - [Pack hub](design-signup)
-  - [Logical](design-signup-logical)
-  - [Technical](design-signup-technical)
-  - [Decision](design-signup-decision)
+### Technical Design
+- [[Technical Design] Login](technical-design-login)
+- [[Technical Design] Signup](technical-design-signup)
+
+### Logical Design
+- [[Logical Design] Login](logical-design-login)
+- [[Logical Design] Signup](logical-design-signup)
+
+### Decision Plan
+- [[Decision Plan] Login](decision-plan-login)
+- [[Decision Plan] Signup](decision-plan-signup)

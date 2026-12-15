@@ -1,15 +1,15 @@
 ---
-title: Decision plan: Login
+title: [Decision Plan] Login
 ---
 
-# Decision plan: Login
+# [Decision Plan] Login
 
 | Field | Value |
 |-------|-------|
 | Status | Draft for business review |
 | Date | 2026-12-01 |
 | Feature | Login (+ forgot password + set new password) |
-| Based on | [[Logical Design] Login / Forgot / Reset](design-login-logical), [[Technical Design] Login / Forgot / Reset](design-login-technical) |
+| Based on | [[Logical Design] Login / Forgot / Reset](logical-design-login), [[Technical Design] Login / Forgot / Reset](technical-design-login) |
 
 ## 1. Current flow (as-is)
 
@@ -178,4 +178,4 @@ graph TD
 
 ---
 
-[Pack hub](design-login) · [Logical](design-login-logical) · [Technical](design-login-technical) · [Decision](design-login-decision) · [Home](Home)
+[Logical Design](logical-design-login) · [Technical Design](technical-design-login) · [Home](Home)
